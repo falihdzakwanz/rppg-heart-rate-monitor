@@ -248,7 +248,6 @@ Final BPM Output (40-240 BPM validated)
 ### Install Dependencies
 
 ```bash
-cd "d:\rPPG Sistem Teknologi Multimedia"
 pip install -r requirements.txt
 ```
 
